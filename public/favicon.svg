@@ -4,8 +4,7 @@
 	 viewBox="0 0 1080 1080" style="enable-background:new 0 0 1080 1080;" xml:space="preserve">
 <style type="text/css">
 	.st0{fill:#FFFFFF;}
-	.st1{fill:#2C3791;}
-	.st2{fill:#F6931B;}
+	.st1{fill:#F6931B;}
 </style>
 <path class="st0" d="M980.4,1080H99.6c-55,0-99.6-44.6-99.6-99.6V99.6C0,44.6,44.6,0,99.6,0h880.9c55,0,99.6,44.6,99.6,99.6v880.9
 	C1080,1035.4,1035.4,1080,980.4,1080z"/>
@@ -15,7 +14,7 @@
 			<polygon class="st1" points="357.9,117.1 357.9,962.9 468.4,962.9 468.4,210 726.8,210 726.8,117.1 			"/>
 		</g>
 		<g>
-			<rect x="137.9" y="117.1" class="st2" width="178.8" height="92.8"/>
+			<rect x="137.9" y="117.1" class="st1" width="178.8" height="92.8"/>
 		</g>
 		<g>
 			<g>
